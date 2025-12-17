@@ -1,6 +1,6 @@
 .founder-section {
   min-height: 100vh;
-  background: var(--color-black);
+  background: var(--bg-primary);
   padding: 120px 40px;
   display: flex;
   align-items: center;
@@ -17,7 +17,7 @@
   font-weight: 800;
   margin-bottom: 80px;
   text-align: center;
-  background: linear-gradient(135deg, #ffffff 0%, #00e5ff 100%);
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--color-cyan) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -37,6 +37,11 @@
   padding: 60px 40px;
   overflow: hidden;
   transition: all 0.3s ease;
+}
+
+[data-theme='light'] .founder-card {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 .founder-card:hover {
@@ -78,7 +83,7 @@
 
 .card-subtitle {
   font-size: clamp(1rem, 1.5vw, 1.3rem);
-  color: var(--color-silver);
+  color: var(--text-secondary);
   margin-bottom: 1.5rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -86,7 +91,7 @@
 
 .card-description {
   font-size: clamp(1rem, 1.2vw, 1.2rem);
-  color: var(--color-silver);
+  color: var(--text-secondary);
   line-height: 1.7;
 }
 
@@ -94,10 +99,32 @@
   .founder-cards {
     grid-template-columns: 1fr;
   }
+
+  .founder-section {
+    padding: 100px 30px;
+  }
 }
 
 @media (max-width: 768px) {
+  .founder-section {
+    padding: 80px 20px;
+  }
+
   .founder-card {
     padding: 40px 30px;
+  }
+
+  .founder-section .section-title {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .founder-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-card {
+    padding: 35px 25px;
   }
 }
