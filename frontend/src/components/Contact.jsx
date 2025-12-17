@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, User, Briefcase } from 'lucide-react';
+import { Mail, User, Briefcase, Github, Linkedin, Instagram } from 'lucide-react';
 import './Contact.css';
 
 const Contact = () => {
@@ -43,14 +43,62 @@ const Contact = () => {
               <Mail size={24} />
               <div>
                 <span className="contact-label">Email</span>
-                <a href="mailto:sanjay@example.com" className="contact-value email-link">
-                  sanjay@example.com
+                <a
+                  href="mailto:sanjay2702@gmail.com"
+                  className="contact-value email-link"
+                >
+                  sanjay2702@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-item">
+              <Github size={24} />
+              <div>
+                <span className="contact-label">GitHub</span>
+                <a
+                  href="https://github.com/Sanjay2k06"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-value email-link"
+                >
+                  Sanjay2k06
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-item">
+              <Linkedin size={24} />
+              <div>
+                <span className="contact-label">LinkedIn</span>
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-value email-link"
+                >
+                  Connect with me
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-item">
+              <Instagram size={24} />
+              <div>
+                <span className="contact-label">Instagram</span>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-value email-link"
+                >
+                  Follow me
                 </a>
               </div>
             </div>
           </div>
 
-          <a href="mailto:sanjay@example.com" className="contact-button">
+          <a href="mailto:sanjay2702@gmail.com" className="contact-button">
             Contact Me
           </a>
         </motion.div>

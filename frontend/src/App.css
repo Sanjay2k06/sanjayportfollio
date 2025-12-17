@@ -16,16 +16,17 @@
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background-color: var(--color-black);
-  color: var(--color-white);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
   overflow-x: hidden;
   cursor: none;
 }
 
 .App {
   min-height: 100vh;
-  background-color: var(--color-black);
+  background-color: var(--bg-primary);
   position: relative;
+  transition: background-color 0.3s ease;
 }
 
 .main-content {
@@ -52,7 +53,7 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-charcoal);
+  background: var(--bg-secondary);
 }
 
 ::-webkit-scrollbar-thumb {
@@ -66,18 +67,20 @@ html {
 
 /* Section spacing */
 section {
-  padding: 80px 20px;
+  padding: 100px 20px;
   position: relative;
 }
 
 /* Text selection */
 ::selection {
   background-color: var(--color-cyan);
-  color: var(--color-black);
+  color: var(--bg-primary);
 }
 
 /* Hide default cursor on interactive elements */
-a, button, .interactive {
+a,
+button,
+.interactive {
   cursor: none;
 }
 
@@ -99,5 +102,22 @@ a, button, .interactive {
   to {
     transform: translateY(0);
     opacity: 1;
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+
+  body {
+    cursor: auto;
+  }
+
+  a,
+  button,
+  .interactive {
+    cursor: pointer;
   }
 }
