@@ -1,6 +1,6 @@
 .contact-section {
   min-height: 100vh;
-  background: linear-gradient(180deg, var(--color-charcoal) 0%, var(--color-black) 100%);
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
   padding: 120px 40px;
   display: flex;
   align-items: center;
@@ -20,7 +20,7 @@
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 800;
   margin-bottom: 30px;
-  background: linear-gradient(135deg, #ffffff 0%, #00e5ff 100%);
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--color-cyan) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -28,7 +28,7 @@
 
 .contact-intro {
   font-size: clamp(1.2rem, 1.5vw, 1.5rem);
-  color: var(--color-silver);
+  color: var(--text-secondary);
   margin-bottom: 60px;
   line-height: 1.7;
 }
@@ -36,7 +36,7 @@
 .contact-details {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 20px;
   margin-bottom: 60px;
   text-align: left;
 }
@@ -50,6 +50,11 @@
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 15px;
   transition: all 0.3s ease;
+}
+
+[data-theme='light'] .contact-item {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 .contact-item:hover {
@@ -66,19 +71,21 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
+  flex: 1;
 }
 
 .contact-label {
   font-size: 0.9rem;
-  color: var(--color-silver);
+  color: var(--text-secondary);
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
 
 .contact-value {
   font-size: 1.2rem;
-  color: var(--color-white);
+  color: var(--text-primary);
   font-weight: 500;
+  word-break: break-all;
 }
 
 .email-link {
@@ -88,7 +95,7 @@
 }
 
 .email-link:hover {
-  color: var(--color-white);
+  color: var(--text-primary);
 }
 
 .contact-button {
@@ -97,7 +104,7 @@
   font-size: 1.1rem;
   font-weight: 600;
   text-decoration: none;
-  color: var(--color-black);
+  color: var(--bg-primary);
   background: var(--color-cyan);
   border: 2px solid var(--color-cyan);
   border-radius: 10px;
@@ -111,12 +118,45 @@
   box-shadow: 0 15px 40px rgba(0, 229, 255, 0.4);
 }
 
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: 100px 30px;
+  }
+}
+
 @media (max-width: 768px) {
+  .contact-section {
+    padding: 80px 20px;
+  }
+
   .contact-details {
     gap: 20px;
   }
 
   .contact-item {
+    padding: 20px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .contact-value {
+    font-size: 1.1rem;
+  }
+
+  .contact-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-item {
     padding: 20px;
+    gap: 15px;
+  }
+
+  .contact-value {
+    font-size: 1rem;
   }
 }
