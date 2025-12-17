@@ -46,8 +46,8 @@ const SplashScreen = () => {
   return (
     <div ref={splashRef} className="splash-screen">
       <div ref={textRef} className="splash-text">
-        <h1 className="splash-title">InoSphere</h1>
-        <p className="splash-subtitle">The World of Innovation</p>
+        <h1 className="splash-title">Welcome</h1>
+        <p className="splash-subtitle">To My Portfolio</p>
       </div>
     </div>
   );
