@@ -1,0 +1,122 @@
+.contact-section {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--color-charcoal) 0%, var(--color-black) 100%);
+  padding: 120px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-container {
+  max-width: 900px;
+  width: 100%;
+}
+
+.contact-content {
+  text-align: center;
+}
+
+.contact-section .section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #ffffff 0%, #00e5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.contact-intro {
+  font-size: clamp(1.2rem, 1.5vw, 1.5rem);
+  color: var(--color-silver);
+  margin-bottom: 60px;
+  line-height: 1.7;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 60px;
+  text-align: left;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 30px;
+  background: rgba(26, 26, 26, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  border-color: var(--color-cyan);
+  transform: translateX(10px);
+}
+
+.contact-item svg {
+  color: var(--color-cyan);
+  flex-shrink: 0;
+}
+
+.contact-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-label {
+  font-size: 0.9rem;
+  color: var(--color-silver);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.contact-value {
+  font-size: 1.2rem;
+  color: var(--color-white);
+  font-weight: 500;
+}
+
+.email-link {
+  color: var(--color-cyan);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.email-link:hover {
+  color: var(--color-white);
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 18px 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--color-black);
+  background: var(--color-cyan);
+  border: 2px solid var(--color-cyan);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background: transparent;
+  color: var(--color-cyan);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0, 229, 255, 0.4);
+}
+
+@media (max-width: 768px) {
+  .contact-details {
+    gap: 20px;
+  }
+
+  .contact-item {
+    padding: 20px;
+  }
+}
