@@ -1,6 +1,6 @@
 .about-section {
   min-height: 100vh;
-  background: linear-gradient(180deg, var(--color-charcoal) 0%, var(--color-black) 100%);
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
   padding: 120px 40px;
   display: flex;
   align-items: center;
