@@ -1,0 +1,106 @@
+.skills-section {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--color-black) 0%, var(--color-charcoal) 100%);
+  padding: 120px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills-container {
+  max-width: 1400px;
+  width: 100%;
+}
+
+.skills-section .section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 80px;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff 0%, #00e5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 60px;
+}
+
+.skill-category {
+  background: rgba(26, 26, 26, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 50px 40px;
+  transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+  border-color: var(--color-cyan);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 229, 255, 0.1);
+}
+
+.category-title {
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-cyan);
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.category-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background: var(--color-cyan);
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.2s ease;
+}
+
+.skill-item:hover {
+  transform: translateX(10px);
+}
+
+.skill-bullet {
+  width: 8px;
+  height: 8px;
+  background: var(--color-cyan);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.skill-name {
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  color: var(--color-silver);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .skill-category {
+    padding: 40px 30px;
+  }
+}
